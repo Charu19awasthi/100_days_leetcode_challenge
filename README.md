@@ -130,12 +130,14 @@ Let's grow together as problem solvers 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 ## Binary Search
@@ -189,6 +191,7 @@ Let's grow together as problem solvers 🚀
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
