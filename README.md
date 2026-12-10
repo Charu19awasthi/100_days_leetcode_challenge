@@ -129,6 +129,7 @@ Let's grow together as problem solvers 🚀
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -179,6 +180,7 @@ Let's grow together as problem solvers 🚀
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Charu19awasthi/100_days_leetcode_challenge/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
